@@ -1,0 +1,6 @@
+# Archivos que se regeneran al ejecutar el proyecto
+__pycache__/
+*.pyc
+datos/
+modelos/
+resultados/
